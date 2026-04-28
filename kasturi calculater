@@ -1,0 +1,15 @@
+def addition(a,b):
+    return a+b
+def subtraction(c,d):
+    return c-d
+def multiplication(e,f):
+    return e*f
+def division(g,h):
+    return g/h
+print("welcome to kasturi's calculator!")
+number1=int(input("enter the number 1:"))
+number2=int(input("enter the number 2:"))
+print("addition:",addition(number1, number2))
+print("subtraction:",subtraction(number1, number2))
+print("multiplication:",multiplication(number1, number2))
+print("division:",division(number1,number2))
